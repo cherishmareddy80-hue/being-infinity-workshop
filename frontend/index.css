@@ -10,7 +10,24 @@
     margin-left: auto;
     margin-right: auto;
 }
-
+.navbar {
+    background-color: skyblue;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+}
+.navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+.navbar a:hover {
+    background-color: rgb(20, 102, 144);
+    cursor: pointer;
+}
 .card img{
     width: 100%;
 }
@@ -26,4 +43,7 @@
 .card button:hover{
     background-color: burlywood;
 
+}
+body{
+    margin: 0;
 }
